@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Research interests and publications of Anumoy Ganguly.">
+  <meta name="description" content="Research by Anumoy Ganguly on hydrogen plasma ironmaking, steel waste recycling, and grain boundaries in alloys.">
   <title>Research | Anumoy Ganguly</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://anumoy-ganguly.github.io/research.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Research | Anumoy Ganguly">
-  <meta property="og:description" content="Research interests and publications of Anumoy Ganguly.">
+  <meta property="og:description" content="Research by Anumoy Ganguly on hydrogen plasma ironmaking, steel waste recycling, and grain boundaries in alloys.">
   <meta property="og:url" content="https://anumoy-ganguly.github.io/research.html">
   <meta property="og:image" content="https://anumoy-ganguly.github.io/Images/share-card.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,9 +27,64 @@
     <p class="eyebrow">PhD research question</p>
     <h1>Can plasma-enabled hydrogen chemistry fundamentally change how we produce metals, control materials, and decarbonize high-temperature industrial processes?</h1>
     <div class="research-intro"><p class="lede">My current PhD work investigates hydrogen plasmas for sustainable metals production and recycling. The broader motivation is to reduce the environmental footprint of metallurgical processes, including steelmaking, which remains a major contributor to industrial CO₂ emissions.</p></div>
-    <section class="research-grid">
-      <article><h2>Research interests</h2><ul class="interest-list"><li>Sustainable metals production and recycling</li><li>Hydrogen plasma metallurgy</li><li>Grain-boundary segregation in alloys</li><li>Molecular dynamics and Monte Carlo simulations</li><li>Nano-characterization and physical metallurgy</li></ul></article>
-      <article><h2>Previous work</h2><div class="timeline"><div><span>Master's thesis</span><h3>Atomistic insights into segregation in Mg alloys</h3><p>Used atomistic approaches to understand segregation behavior at grain boundaries in magnesium alloys.</p></div><div><span>Master's thesis</span><h3>Low-temperature thermoelectric alloys</h3><p>Studied the role of grain boundaries in thermoelectric performance using nano-characterization techniques.</p></div><div><span>Bachelor's thesis</span><h3>Medium-entropy alloys</h3><p>Worked on synthesis and characterization of medium-entropy alloy systems.</p></div></div></article>
+    <nav class="topic-nav" aria-label="Research topics"><a href="#hydrogen-plasma">Hydrogen plasma</a><a href="#recycling">Recycling</a><a href="#segregation">Grain boundaries</a><a href="#thermoelectrics">Thermoelectrics</a><a href="#medium-entropy-alloys">Medium-entropy alloys</a><a href="#publications">Publications</a></nav>
+    <section class="section two-column topic" id="hydrogen-plasma">
+      <div>
+        <p class="eyebrow">PhD research</p>
+        <h2>Making iron with hydrogen plasma</h2>
+      </div>
+      <div class="prose">
+        <p>Iron is usually extracted from its ore with carbon, which releases CO₂. Hydrogen can do the same job and leave water vapor instead. In hydrogen plasma smelting reduction (HPSR), an electric arc turns the gas into a plasma that melts and reduces the ore at the same time, so reduction, melting, and refining can happen in a single step.</p>
+        <p>On the way to metal, the ore passes through a series of iron oxides:</p>
+        <ol class="pathway" aria-label="Reduction pathway from hematite to iron"><li>Hematite<span>Fe₂O₃</span></li><li>Magnetite<span>Fe₃O₄</span></li><li>Wüstite<span>FeO</span></li><li>Iron<span>Fe</span></li></ol>
+        <h3>Modeling the process</h3>
+        <p>With colleagues, I contributed to a kinetic model that simulates how hematite is reduced in a laboratory arc furnace under an argon-hydrogen atmosphere. Compared with experiments, it accurately predicts how the composition of the metal and oxide changes over time.</p>
+        <h3>Reading the light of the plasma</h3>
+        <p>A plasma's light carries information about what is happening inside the furnace. We studied how arc length and current change that light, and found that it can be used to estimate the arc length when the arc cannot be seen directly. This is a step toward monitoring the process at industrial scale.</p>
+        <p class="topic-papers"><strong>Papers:</strong> <a href="https://doi.org/10.1016/j.ces.2026.124018" target="_blank" rel="noopener">Chemical Engineering Science (2026)</a>, <a href="https://doi.org/10.1007/s11663-025-03552-5" target="_blank" rel="noopener">Metallurgical and Materials Transactions B (2025)</a></p>
+      </div>
+    </section>
+    <section class="section two-column topic" id="recycling">
+      <div>
+        <p class="eyebrow">PhD research</p>
+        <h2>Recycling steel waste into iron</h2>
+      </div>
+      <div class="prose">
+        <p>Mill scale is an iron-oxide-rich residue that forms when steel is cast and hot rolled. It amounts to about 2% of global steel output, but impurities make it hard to recycle into a high-purity product.</p>
+        <p>We compared two hydrogen-based ways of turning it back into iron, and the plasma route was much faster:</p>
+        <dl class="compare"><div><dt>Solid-state direct reduction</dt><dd>92% converted in 180 minutes</dd></div><div><dt>Hydrogen plasma</dt><dd>91% converted in 20 minutes</dd></div></dl>
+        <p>We also found that local concentrations of impurities such as manganese slow the final conversion to iron during direct reduction.</p>
+        <p class="topic-papers"><strong>Paper:</strong> <a href="https://doi.org/10.1002/srin.202501070" target="_blank" rel="noopener">steel research international (2026)</a></p>
+      </div>
+    </section>
+    <section class="section two-column topic" id="segregation">
+      <div>
+        <p class="eyebrow">Master's thesis</p>
+        <h2>How atoms gather at grain boundaries in magnesium alloys</h2>
+      </div>
+      <div class="prose">
+        <p>Magnesium alloys are light and strong, but difficult to form. One way to improve them is to control which atoms collect at the boundaries between crystal grains, a process called segregation.</p>
+        <p>I used atomistic simulations, combining molecular dynamics with Monte Carlo methods, to study segregation in magnesium-aluminum alloys whose grains share a preferred orientation, known as a basal texture. The segregation energies fall into two distinct groups, unlike the single skewed distribution found in randomly oriented grains. The simulations also showed the grain boundaries changing structure and forming new, closely packed phases as conditions change.</p>
+        <p class="topic-papers"><strong>Paper:</strong> <a href="https://doi.org/10.1016/j.actamat.2024.120556" target="_blank" rel="noopener">Acta Materialia (2025)</a></p>
+      </div>
+    </section>
+    <section class="section two-column topic" id="thermoelectrics">
+      <div>
+        <p class="eyebrow">Master's thesis</p>
+        <h2>Low-temperature thermoelectric alloys</h2>
+      </div>
+      <div class="prose">
+        <p>Thermoelectric materials convert heat directly into electricity, and can also use electricity for cooling. In my second master's thesis, I used nano-characterization techniques to study how grain boundaries affect the performance of alloys designed for low temperatures.</p>
+      </div>
+    </section>
+    <section class="section two-column topic" id="medium-entropy-alloys">
+      <div>
+        <p class="eyebrow">Bachelor's thesis</p>
+        <h2>Medium-entropy alloys</h2>
+      </div>
+      <div class="prose">
+        <p>Most alloys are built around one main metal. Medium-entropy alloys instead combine several elements in substantial amounts. For my bachelor's thesis, I worked on synthesizing and characterizing alloys of this kind.</p>
+      </div>
     </section>
     <section class="section compact" id="publications"><div class="section-heading"><p class="eyebrow">Publications</p><h2>Selected publications</h2></div><ol class="publication-list">
         <li><strong>Anumoy Ganguly</strong>, Hexin Wang, Julien Guénolé, Aruna Prakash, Sandra Korte-Kerzel, Talal Al-Samman, and Zhuocheng Xie. “Grain boundary segregation spectrum in basal-textured Mg alloys: From solute decoration to structural transition.” <em>Acta Materialia</em> 283 (2025), 120556. <a href="https://doi.org/10.1016/j.actamat.2024.120556" target="_blank" rel="noopener">doi:10.1016/j.actamat.2024.120556</a></li>
