@@ -56,6 +56,7 @@ h3 { margin-bottom: 6px; font-size: 20px; line-height: 1.25; }
 .meta { color: var(--coral) !important; font-size: 13px; font-weight: 800; text-transform: uppercase; }
 .publication-list { display: grid; gap: 18px; max-width: 960px; margin: 0; padding-left: 22px; color: var(--muted); }
 .publication-list li { padding-left: 8px; }
+.publication-list strong { color: var(--ink); }
 .inner-page { padding: 62px 0 86px; }
 .research-intro, .page-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 42px; padding-bottom: 54px; border-bottom: 1px solid var(--line); }
 .research-intro .lede { margin-bottom: 0; }
